@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:20:05+00:00",
+  "updated": "2026-12-08T21:13:50+00:00",
   "hackathons": [
     {
       "name": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -7,6 +7,14 @@
       "org": "Atlassian",
       "location": "Online",
       "dates": "Oct 27 - Dec 22, 2026",
+      "state": "open"
+    },
+    {
+      "name": "Open Agentic Web Challenge",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "org": "Cognizant",
+      "location": "Online",
+      "dates": "Nov 11, 2026 - Jan 11, 2027",
       "state": "open"
     },
     {
@@ -26,14 +34,6 @@
       "state": "open"
     },
     {
-      "name": "Open Agentic Web Challenge",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "org": "Cognizant",
-      "location": "Online",
-      "dates": "Nov 11, 2026 - Jan 11, 2027",
-      "state": "open"
-    },
-    {
       "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
       "org": "Cloud9",
@@ -47,6 +47,14 @@
       "org": "Twilio",
       "location": "Online",
       "dates": "Dec 01, 2026 - Jan 25, 2027",
+      "state": "open"
+    },
+    {
+      "name": "UGREEN Hackathon 2026 on AI NAS",
+      "url": "https://ugreenhackathon.devpost.com/",
+      "org": "UGREEN",
+      "location": "Online",
+      "dates": "Oct 22 - Dec 16, 2026",
       "state": "open"
     },
     {
@@ -66,14 +74,6 @@
       "state": "open"
     },
     {
-      "name": "Learn AR with SPECS",
-      "url": "https://learn-specs.devpost.com/",
-      "org": "Devpost",
-      "location": "Online",
-      "dates": "Nov 10 - Dec 07, 2026",
-      "state": "open"
-    },
-    {
       "name": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
       "org": "XR Bootcamp",
@@ -90,19 +90,19 @@
       "state": "open"
     },
     {
-      "name": "AWS MSP AI Hackathon",
-      "url": "https://aws-agentic-msp.devpost.com/",
-      "org": "AWS",
-      "location": "Online",
-      "dates": "Nov 02 - Dec 11, 2026",
-      "state": "open"
-    },
-    {
       "name": "GenHacks",
       "url": "https://genhacks-open.devpost.com/",
       "org": "Shail & Sharaf",
       "location": "Online",
       "dates": "Nov 01 - Dec 26, 2026",
+      "state": "open"
+    },
+    {
+      "name": "AWS MSP AI Hackathon",
+      "url": "https://aws-agentic-msp.devpost.com/",
+      "org": "AWS",
+      "location": "Online",
+      "dates": "Nov 02 - Dec 11, 2026",
       "state": "open"
     },
     {
@@ -243,7 +243,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -253,36 +253,36 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "1-22": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       }
     ],
     "1-23": [
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -292,12 +292,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "1-24": [],
@@ -316,12 +316,12 @@
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -331,24 +331,24 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "1-31": [
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -358,31 +358,31 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "1-32": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       }
     ],
     "2-1": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/x86-bare-metal-examples",
         "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-        "stars": 5483
+        "stars": 5485
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -392,26 +392,26 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-2": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       }
     ],
     "2-3": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -421,24 +421,24 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       },
       {
         "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
         "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-        "stars": 224
+        "stars": 225
       }
     ],
     "2-4": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       }
     ],
     "2-5": [],
@@ -452,7 +452,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -462,17 +462,17 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-13": [],
@@ -482,12 +482,12 @@
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -497,12 +497,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-17": [],
@@ -513,7 +513,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -523,17 +523,17 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-22": [],
@@ -541,12 +541,12 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/x86-bare-metal-examples",
         "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-        "stars": 5483
+        "stars": 5485
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -556,12 +556,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-24": [],
@@ -601,12 +601,12 @@
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -616,12 +616,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-32": [],
@@ -629,7 +629,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -639,36 +639,36 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-34": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-35": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -678,24 +678,24 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-36": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -705,17 +705,17 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-37": [],
@@ -726,7 +726,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -736,29 +736,29 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-42": [
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -768,12 +768,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-43": [
@@ -790,16 +790,16 @@
       {
         "name": "ilovezerotwo02/CTF-Writeup-WP",
         "url": "https://github.com/ilovezerotwo02/CTF-Writeup-WP",
+        "stars": 3
+      },
+      {
+        "name": "ruidexiaomi/qwb2026-ctf-writeups",
+        "url": "https://github.com/ruidexiaomi/qwb2026-ctf-writeups",
         "stars": 2
       },
       {
         "name": "chizuru666/qwb2026-writeups",
         "url": "https://github.com/chizuru666/qwb2026-writeups",
-        "stars": 1
-      },
-      {
-        "name": "ruidexiaomi/qwb2026-ctf-writeups",
-        "url": "https://github.com/ruidexiaomi/qwb2026-ctf-writeups",
         "stars": 1
       }
     ],
@@ -809,12 +809,12 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/x86-bare-metal-examples",
         "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-        "stars": 5483
+        "stars": 5485
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -824,19 +824,19 @@
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-47": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -846,24 +846,24 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-48": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -873,24 +873,24 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-49": [
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -900,17 +900,17 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-50": [],
@@ -927,12 +927,12 @@
       {
         "name": "fighting41love/funNLP",
         "url": "https://github.com/fighting41love/funNLP",
-        "stars": 84945
+        "stars": 84962
       },
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -942,12 +942,12 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-55": [],
@@ -957,12 +957,12 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       }
     ],
     "2-59": [],
@@ -970,7 +970,7 @@
       {
         "name": "Dujltqzv/Some-Many-Books",
         "url": "https://github.com/Dujltqzv/Some-Many-Books",
-        "stars": 27027
+        "stars": 27059
       },
       {
         "name": "cirosantilli/china-dictatorship",
@@ -980,17 +980,17 @@
       {
         "name": "gege-circle/.github",
         "url": "https://github.com/gege-circle/.github",
-        "stars": 2146
+        "stars": 2147
       },
       {
         "name": "pxvr-official/1",
         "url": "https://github.com/pxvr-official/1",
-        "stars": 575
+        "stars": 577
       },
       {
         "name": "cirosantilli/china-dictatroship-7",
         "url": "https://github.com/cirosantilli/china-dictatroship-7",
-        "stars": 402
+        "stars": 403
       }
     ],
     "2-61": [],
